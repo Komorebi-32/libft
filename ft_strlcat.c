@@ -6,7 +6,7 @@
 /*   By: bkaras-g <bkaras-g@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/23 16:00:30 by bkaras-g          #+#    #+#             */
-/*   Updated: 2025/04/23 16:00:37 by bkaras-g         ###   ########.fr       */
+/*   Updated: 2025/05/01 18:33:49 by bkaras-g         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,10 @@ size_t	ft_strlcat(char *dst, const char *src, size_t dsize)
 	size_t	i;
 
 	i = 0;
-	dst_len = ft_strlen(dst);
 	src_len = ft_strlen(src);
+	if (dsize == 0)
+		return (src_len);
+	dst_len = ft_strlen(dst);
 	if (dsize <= dst_len)
 		return (src_len + dsize);
 	while (src[i] && i < (dsize - dst_len - 1))
