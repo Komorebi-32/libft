@@ -53,7 +53,9 @@ BSRC = $(addsuffix _bonus.c, ft_lstnew \
 		ft_lstlast \
 		ft_lstadd_back \
 		ft_lstdelone \
-		ft_lstclear)
+		ft_lstclear \
+		ft_lstiter \
+		ft_lstmap)
 
 OBJ := $(SRC:%.c=%.o)
 BOBJ := $(BSRC:%.c=%.o)
